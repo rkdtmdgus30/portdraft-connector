@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "portdraft",
+  "version": "0.5.0",
+  "description": "Rehearse a database migration on synthetic records, then check aggregate counts for missing rows, changed owners and failed permission tests.",
+  "author": {
+    "name": "Portdraft"
+  },
+  "homepage": "https://portdraft.pages.dev",
+  "repository": "https://github.com/rkdtmdgus30/portdraft-connector",
+  "license": "MIT",
+  "keywords": [
+    "database",
+    "migration",
+    "permissions",
+    "preflight",
+    "mcp"
+  ]
+}
